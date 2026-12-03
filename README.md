@@ -2,7 +2,7 @@
 
 ## 1. Loom Walkthrough Video
 
-- **Video URL:** [Watch 5-Minute Walkthrough](LOOM_URL_PENDING)
+- **Video URL:** [Watch 5-Minute Walkthrough](https://youtu.be/_6ojd9Ng2uc)
 
 ## 2. Task & Calibration Summary
 
