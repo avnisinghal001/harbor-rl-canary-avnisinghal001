@@ -1,0 +1,11 @@
+CLI validation: False
+Basic status filtering: True
+VALID to PENDING: False
+FAILED to PENDING: False
+Status filtering: False
+Timezone conversion: True
+Timestamp precision: True
+Equal timestamp tie: False
+Three-way timestamp tie: False
+Timezone deduplication: False
+Final reward: 0.0

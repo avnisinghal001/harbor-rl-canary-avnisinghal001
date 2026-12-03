@@ -1,0 +1,19 @@
+Seed: 13932908601170344626
+Two arguments rejected: True
+Valid CLI control: True
+CLI validation: True
+Basic status filtering: True
+VALID to PENDING: False
+FAILED to PENDING: False
+PENDING to VALID: True
+Status filtering: False
+Timezone conversion: True
+Timestamp precision: True
+Equal timestamp tie: True
+Three-way timestamp tie: True
+Late stale retry: False
+Stale retry tie: False
+Stale retry precision: False
+Interleaved + rounding: False
+Timezone deduplication: False
+Final reward: 0.15

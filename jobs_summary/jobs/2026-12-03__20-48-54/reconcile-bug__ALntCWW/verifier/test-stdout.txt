@@ -1,0 +1,4 @@
+CLI validation: True
+Status filtering: True
+Timezone deduplication: True
+Final reward: 1.0

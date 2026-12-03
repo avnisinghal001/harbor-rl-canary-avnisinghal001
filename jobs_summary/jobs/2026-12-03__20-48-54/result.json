@@ -1,0 +1,47 @@
+{
+    "schema_version": 1,
+    "id": "9263b4fa-af6e-41c8-b046-2729996d6576",
+    "started_at": "2026-12-03T20:48:56.610063",
+    "updated_at": "2026-12-03T20:58:10.165121",
+    "finished_at": "2026-12-03T20:58:10.165121",
+    "n_total_trials": 3,
+    "stats": {
+        "n_completed_trials": 3,
+        "n_errored_trials": 1,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "terminus-2__gemini-2.5-flash__adhoc": {
+                "n_trials": 2,
+                "n_errors": 1,
+                "metrics": [
+                    {
+                        "mean": 1.0
+                    }
+                ],
+                "pass_at_k": {
+                    "2": 1.0
+                },
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "reconcile-bug__ALntCWW",
+                            "reconcile-bug__jdptuPo"
+                        ]
+                    }
+                },
+                "exception_stats": {
+                    "RuntimeError": [
+                        "reconcile-bug__dxeRPfG"
+                    ]
+                }
+            }
+        },
+        "n_input_tokens": 75070,
+        "n_cache_tokens": 12191,
+        "n_output_tokens": 11499,
+        "cost_usd": 0.04797693
+    }
+}
